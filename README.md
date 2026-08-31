@@ -1,5 +1,5 @@
 # Juan Carlos Lara
-### Data Scientist | Business Analytics | FP&A Specialist
+### Senior Business Analytics Manager & Lead Data Analyst | AI & Data Governance
 
 *Traduciendo la complejidad de los datos en rentabilidad operativa y decisiones estratégicas.*
 
